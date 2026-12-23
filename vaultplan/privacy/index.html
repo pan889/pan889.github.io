@@ -63,7 +63,7 @@
     <h2>1. 기기에 저장하는 정보</h2>
     <div class="table"><table>
       <tr><th>항목</th><th>내용</th><th>목적</th></tr>
-      <tr><td>게임 진행</td><td>판마다 받은 별과 최소 틱, 마지막으로 짠 계획, 도둑이 입은 의상</td><td>이어서 플레이하고, 기록과 의상을 보여 줍니다</td></tr>
+      <tr><td>게임 진행</td><td>판마다 받은 별과 최소 틱, 마지막으로 짠 계획, 도둑이 입은 의상, 광고를 보고 연 판과 의상</td><td>이어서 플레이하고, 기록과 의상을 보여 줍니다</td></tr>
       <tr><td>일일 작전 기록</td><td>최근 7일의 별과 계획</td><td>일일 작전 목록에서 내 기록을 보여 줍니다. 7일이 지나면 지워집니다</td></tr>
       <tr><td>설정</td><td>음악, 효과음, 진동, 쉬운 계획</td><td>고른 설정을 다음에도 씁니다</td></tr>
     </table></div>
@@ -75,9 +75,9 @@
       AdMob 에서는 이용자를 알아볼 수 없는 집계 통계(광고 노출 수, 수익 등)만 봅니다.</p>
 
     <h2>3. 광고 — Google AdMob</h2>
-    <p>배너 광고는 앱을 쓰는 동안 모든 화면의 아래쪽에 나옵니다. 전면 광고는 캠페인 열 판을 깬 뒤부터, 판 세 개를 깰 때마다 한 번 결과 화면에서
-      지도나 일일 작전 목록으로 돌아갈 때만 나옵니다. 보상형 광고는 계획을 짜다가 이용자가 [광고] 표시가 있는 힌트 버튼을
-      누를 때만 나옵니다. 작전을 짜거나 실행하는 동안 전면 광고가 저절로 나오지는 않습니다.
+    <p>배너 광고는 앱을 쓰는 동안 모든 화면의 아래쪽에 나옵니다. 전면 광고는 판 두 개를 깰 때마다 한 번, 결과 화면에서
+      지도·일일 작전 목록·다음 판으로 넘어갈 때만 나옵니다. 보상형 광고는 힌트 보기, 잠긴 판 열기, 잠긴 의상 얻기에서 이용자가 [광고] 표시가 있는 곳을
+      직접 눌렀을 때만 나옵니다. 작전을 짜거나 실행하는 동안 전면 광고가 저절로 나오지는 않습니다.
       이를 위해 Google 의 모바일 광고 SDK(AdMob)를 씁니다. 이 SDK 는 다음 정보를 수집해 Google 로 보냅니다.</p>
     <ul>
       <li>기기 식별자 — Android 광고 ID, 앱 세트 ID</li>
@@ -155,7 +155,7 @@
     <h2>1. Information stored on your device</h2>
     <div class="table"><table>
       <tr><th>Item</th><th>Contents</th><th>Purpose</th></tr>
-      <tr><td>Game progress</td><td>Stars and fewest ticks for each level, the last plan you made, and the outfits your crew wears</td><td>So you can continue playing and see your records and outfits</td></tr>
+      <tr><td>Game progress</td><td>Stars and fewest ticks for each level, the last plan you made, the outfits your crew wears, and the levels and outfits you unlocked by watching ads</td><td>So you can continue playing and see your records and outfits</td></tr>
       <tr><td>Daily Job record</td><td>Stars and plans from the last 7 days</td><td>To show your own records in the Daily Job list. Deleted after 7 days</td></tr>
       <tr><td>Settings</td><td>Music, sound effects, vibration, Easy planning</td><td>So your choices are kept next time</td></tr>
     </table></div>
@@ -167,9 +167,9 @@
       statistics (such as impressions and revenue) that cannot identify you.</p>
 
     <h2>3. Advertising — Google AdMob</h2>
-    <p>A banner ad is shown at the bottom of every screen while you use the app. After you have cleared ten campaign levels, an interstitial ad appears once for every three levels
-      you clear, only when you leave the result screen for the map or the Daily Job list. Rewarded ads appear only when you press the
-      hint button marked [Ad] while planning. Interstitial ads never appear while you are planning or running a plan.
+    <p>A banner ad is shown at the bottom of every screen while you use the app. An interstitial ad appears once for every two levels
+      you clear, only when you leave the result screen for the map, the Daily Job list or the next level. Rewarded ads appear only when you
+      choose an option marked [Ad]: to see a hint, unlock a level or get a locked outfit. Interstitial ads never appear while you are planning or running a plan.
       The app uses Google's Mobile Ads SDK (AdMob) for this, which collects the following and sends it to Google:</p>
     <ul>
       <li>Device identifiers — Android advertising ID, app set ID</li>
@@ -248,7 +248,7 @@
     <h2>1. 端末に保存する情報</h2>
     <div class="table"><table>
       <tr><th>項目</th><th>内容</th><th>目的</th></tr>
-      <tr><td>ゲームの進行</td><td>各ステージの星と最少ティック、最後に立てた計画、怪盗の衣装</td><td>続きから遊び、記録と衣装を表示するため</td></tr>
+      <tr><td>ゲームの進行</td><td>各ステージの星と最少ティック、最後に立てた計画、怪盗の衣装、広告を見て開いたステージと衣装</td><td>続きから遊び、記録と衣装を表示するため</td></tr>
       <tr><td>デイリー作戦の記録</td><td>直近7日間の星と計画</td><td>デイリー作戦の一覧で自分の記録を表示するため。7日を過ぎると消去されます</td></tr>
       <tr><td>設定</td><td>音楽、効果音、振動、かんたん計画</td><td>選んだ設定を次回も使うため</td></tr>
     </table></div>
@@ -259,9 +259,9 @@
     <p>ありません。開発者は利用者を識別できる情報を収集・保管・提供しません。AdMob では利用者を識別できない集計統計（広告の表示回数、収益など）のみを確認します。</p>
 
     <h2>3. 広告 — Google AdMob</h2>
-    <p>バナー広告は、アプリの利用中すべての画面の下部に表示します。インタースティシャル広告は、キャンペーンを10ステージクリアした後、3ステージクリアするごとに1回、
-      結果画面から地図またはデイリー作戦の一覧に戻るときだけ表示します。リワード広告は、計画中に利用者が［広告］と書かれたヒントボタンを
-      押したときだけ表示します。計画中や実行中にインタースティシャル広告が表示されることはありません。
+    <p>バナー広告は、アプリの利用中すべての画面の下部に表示します。インタースティシャル広告は、2ステージクリアするごとに1回、
+      結果画面から地図・デイリー作戦の一覧・次のステージへ移るときだけ表示します。リワード広告は、ヒントの表示、ロックされたステージの開放、ロックされた衣装の獲得のために、利用者が［広告］の表示がある場所を
+      自分で押したときだけ表示します。計画中や実行中にインタースティシャル広告が表示されることはありません。
       そのために Google のモバイル広告 SDK（AdMob）を使用します。この SDK は次の情報を収集して Google に送信します。</p>
     <ul>
       <li>端末識別子 — Android 広告 ID、アプリセット ID</li>
